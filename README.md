@@ -3,6 +3,8 @@
 Short, aggressive name. Purpose-built to spot **sudden, ultra-short spikes/drops** in price (micro-volatility)
 and raise an early alert. Includes a Streamlit dashboard and a console simulator.
 
+## Live Demo: https://rupture.streamlit.app
+
 ## What this prototype does
 - Downloads intraday data (default: `QQQ`) via `yfinance`
 - Computes **log-returns**, **EMA micro-volatility**, rolling **MAD Z-score**
